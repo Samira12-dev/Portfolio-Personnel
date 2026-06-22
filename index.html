@@ -1,0 +1,493 @@
+<html lang="en" data-theme="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samira — Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <header id="navbar" style="box-shadow: none;">
+    <div class="nav-inner">
+      <a href="#home" class="logo">✦ <span>Samira</span>El Boussidi</a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-a">Home</a>
+        <a href="#about" class="nav-a active">About</a>
+        <a href="#skills" class="nav-a">Skills</a>
+        <a href="#projects" class="nav-a">Projects</a>
+        <a href="#experience" class="nav-a">Experience</a>
+        <a href="#contact" class="nav-a">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">🌙</button>
+        <a href="#contact" class="btn btn-primary btn-sm">Let's Talk</a>
+        <button id="hamburger" class="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#home" class="mob-a" onclick="closeMob()">Home</a>
+    <a href="#about" class="mob-a" onclick="closeMob()">About</a>
+    <a href="#skills" class="mob-a" onclick="closeMob()">Skills</a>
+    <a href="#projects" class="mob-a" onclick="closeMob()">Projects</a>
+    <a href="#experience" class="mob-a" onclick="closeMob()">Experience</a>
+    <a href="#contact" class="mob-a" onclick="closeMob()">Contact</a>
+  </div>
+
+  <!-- ── HERO ── -->
+  <section id="home" class="hero">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <div class="hero-content">
+    <h1 class="hero-title">
+  Hi, I'm <span class="grad">Samira El Boussidi</span><br>
+  Full-Stack Developer
+</h1>
+
+<p class="hero-sub">
+  Specialized IT developer from Morocco, passionate about building modern web
+  applications and AI-powered solutions. I transform ideas into responsive,
+  user-friendly, and impactful digital experiences.
+</p>
+      <div class="hero-meta">
+        <span class="meta-item">📍 Morocco / Remote</span>
+        <span class="meta-item"><span class="status-dot"></span> Available for work</span>
+      </div>
+
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View My Work →</a>
+        <a href="#contact" class="btn btn-outline">💬 Let's Talk</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="avatar-frame float">
+        <div class="avatar-inner">👩‍💻</div>
+        <div class="code-chip">
+         
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="about">
+    <div class="orb orb-3"></div>
+
+    <div class="about-img reveal visible">
+      <div class="about-frame">
+        <div class="about-avatar">🧑‍🎓</div>
+        <div class="about-badge-code">&lt;/&gt;</div>
+      </div>
+    </div>
+
+    <div class="about-content reveal visible">
+      <span class="eyebrow">About Me</span>
+      <h2 class="section-title">
+  Passionate about building<br>
+  innovative <span class="grad">digital experiences</span>
+</h2>
+
+<p class="about-text">
+  Specialized IT Developer with a strong interest in web development,
+  software engineering, and emerging technologies. I enjoy creating
+  responsive applications, solving technical challenges, and turning
+  ideas into efficient digital solutions that deliver real value.
+</p>
+      <div class="stats-row">
+        <div class="stat"><div class="stat-n">1</div><div class="stat-l">Years of<br>Experience</div></div>
+        <div class="stat"><div class="stat-n">10+</div><div class="stat-l">Projects<br>Completed</div></div>
+        <div class="stat"><div class="stat-n">3+</div><div class="stat-l">Technologies<br>Mastered</div></div>
+        <div class="stat"><div class="stat-n">100%</div><div class="stat-l">Dedication &amp;<br>Motivation</div></div>
+      </div>
+      <a href="#contact" class="btn btn-outline">More About Me →</a>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills" class="skills">
+  <div class="section-head reveal visible">
+  <span class="eyebrow">My Skills</span>
+  <h2 class="section-title">Technologies I <span class="grad">work with</span></h2>
+</div>
+
+<div class="skills-grid" id="skillsGrid">
+
+  <div class="skill-card reveal visible">
+    <div class="skill-top">
+      <div class="skill-name">
+        <span class="skill-icon">☕</span>
+        Java / Spring Boot
+      </div>
+    </div>
+    <div class="skill-bar">
+      <div class="skill-fill" data-pct="90" style="width: 90%;"></div>
+    </div>
+  </div>
+
+  <div class="skill-card reveal visible">
+    <div class="skill-top">
+      <div class="skill-name">
+        <span class="skill-icon">🎨</span>
+        HTML & CSS
+      </div>
+    </div>
+    <div class="skill-bar">
+      <div class="skill-fill" data-pct="95" style="width: 95%;"></div>
+    </div>
+  </div>
+
+  <div class="skill-card reveal visible">
+    <div class="skill-top">
+      <div class="skill-name">
+        <span class="skill-icon">⚡</span>
+        JavaScript
+      </div>
+    </div>
+    <div class="skill-bar">
+      <div class="skill-fill" data-pct="82" style="width: 82%;"></div>
+    </div>
+  </div>
+
+  <div class="skill-card reveal visible">
+    <div class="skill-top">
+      <div class="skill-name">
+        <span class="skill-icon">🗄️</span>
+        MySQL / SQL
+      </div>
+    </div>
+    <div class="skill-bar">
+      <div class="skill-fill" data-pct="85" style="width: 85%;"></div>
+    </div>
+  </div>
+
+  <div class="skill-card reveal visible">
+    <div class="skill-top">
+      <div class="skill-name">
+        <span class="skill-icon">🐳</span>
+        Docker
+      </div>
+    </div>
+    <div class="skill-bar">
+      <div class="skill-fill" data-pct="72" style="width: 72%;"></div>
+    </div>
+  </div>
+
+  <div class="skill-card reveal visible">
+    <div class="skill-top">
+      <div class="skill-name">
+        <span class="skill-icon">🔗</span>
+        Git / GitHub
+      </div>
+    </div>
+    <div class="skill-bar">
+      <div class="skill-fill" data-pct="88" style="width: 88%;"></div>
+    </div>
+  </div>
+
+  <div class="skill-card reveal visible">
+    <div class="skill-top">
+      <div class="skill-name">
+        <span class="skill-icon">🔒</span>
+        Spring Security
+      </div>
+    </div>
+    <div class="skill-bar">
+      <div class="skill-fill" data-pct="80" style="width: 80%;"></div>
+    </div>
+  </div>
+
+  <div class="skill-card reveal visible">
+    <div class="skill-top">
+      <div class="skill-name">
+        <span class="skill-icon">🗂️</span>
+        Hibernate / JPA
+      </div>
+    </div>
+    <div class="skill-bar">
+      <div class="skill-fill" data-pct="78" style="width: 78%;"></div>
+    </div>
+  </div>
+
+  <div class="skill-card reveal visible">
+    <div class="skill-top">
+      <div class="skill-name">
+        <span class="skill-icon">🛫</span>
+        Flyway Migrations
+      </div>
+    </div>
+    <div class="skill-bar">
+      <div class="skill-fill" data-pct="75" style="width: 75%;"></div>
+    </div>
+  </div>
+
+  <div class="skill-card reveal visible">
+    <div class="skill-top">
+      <div class="skill-name">
+        <span class="skill-icon">🔄</span>
+        CI/CD (GitHub Actions)
+      </div>
+    </div>
+    <div class="skill-bar">
+      <div class="skill-fill" data-pct="70" style="width: 70%;"></div>
+    </div>
+  </div>
+
+</div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects" class="projects">
+    <div class="section-head reveal visible">
+      <span class="eyebrow">Featured Projects</span>
+      <h2 class="section-title">Some of my <span class="grad">recent work</span></h2>
+    </div>
+
+    <div class="filter-bar reveal visible">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="backend">Backend</button>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid">
+    <div class="proj-card reveal visible" data-cat="backend">
+      <div class="proj-thumb">
+        🏥
+        <span class="proj-cat-badge">BACKEND</span>
+      </div>
+      <div class="proj-body">
+        <div class="proj-title">HealthCare System</div>
+        <div class="proj-desc">Système de gestion médicale avec Spring Boot, JWT auth, RBAC granulaire, héritage JPA JOINED. Déployé sur Render avec MySQL Aiven.</div>
+        <div class="proj-tags">
+          <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">MySQL</span><span class="tag">JWT</span><span class="tag">Docker</span>
+        </div>
+        <div class="proj-links">
+          <a href="#" class="proj-link">↗ Live Demo</a>
+          <a href="#" class="proj-link">🐱 GitHub</a>
+        </div>
+      </div>
+    </div>
+  
+    <div class="proj-card reveal visible" data-cat="backend">
+      <div class="proj-thumb">
+        🚗
+        <span class="proj-cat-badge">BACKEND</span>
+      </div>
+      <div class="proj-body">
+        <div class="proj-title">FleetFlow API</div>
+        <div class="proj-desc">API REST de gestion de flotte avec rôles Chauffeur/Manager/Admin, héritage JPA JOINED, Flyway migrations et Spring Security.</div>
+        <div class="proj-tags">
+          <span class="tag">Spring Boot</span><span class="tag">JPA</span><span class="tag">Flyway</span><span class="tag">Spring Security</span>
+        </div>
+        <div class="proj-links">
+          <a href="#" class="proj-link">↗ Live Demo</a>
+          <a href="#" class="proj-link">🐱 GitHub</a>
+        </div>
+      </div>
+    </div>
+  
+    <div class="proj-card reveal visible" data-cat="ai">
+      <div class="proj-thumb">
+        🤖
+        <span class="proj-cat-badge">AI</span>
+      </div>
+      <div class="proj-body">
+        <div class="proj-title">AI Portfolio Builder</div>
+        <div class="proj-desc">Générateur de CV intelligent multi-modèles (Anthropic, OpenAI, Gemini) avec Spring Boot, MapStruct et Thymeleaf frontend.</div>
+        <div class="proj-tags">
+          <span class="tag">Java</span><span class="tag">AI</span><span class="tag">Thymeleaf</span><span class="tag">MapStruct</span><span class="tag">Anthropic</span>
+        </div>
+        <div class="proj-links">
+          <a href="#" class="proj-link">↗ Live Demo</a>
+          <a href="#" class="proj-link">🐱 GitHub</a>
+        </div>
+      </div>
+    </div>
+  
+    <div class="proj-card reveal visible" data-cat="ai">
+      <div class="proj-thumb">
+        🏙️
+        <span class="proj-cat-badge">AI</span>
+      </div>
+      <div class="proj-body">
+        <div class="proj-title">Citizen IA</div>
+        <div class="proj-desc">Application Smart City permettant aux citoyens de signaler des problèmes urbains via une interface intuitive et intelligente.</div>
+        <div class="proj-tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">AI</span>
+        </div>
+        <div class="proj-links">
+          <a href="#" class="proj-link">↗ Live Demo</a>
+          <a href="#" class="proj-link">🐱 GitHub</a>
+        </div>
+      </div>
+    </div>
+  
+    <div class="proj-card reveal visible" data-cat="web">
+      <div class="proj-thumb">
+        📊
+        <span class="proj-cat-badge">WEB</span>
+      </div>
+      <div class="proj-body">
+        <div class="proj-title">Dashboard Analytics</div>
+        <div class="proj-desc">Tableau de bord interactif pour visualiser les données et les statistiques en temps réel avec des graphiques dynamiques.</div>
+        <div class="proj-tags">
+          <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span>
+        </div>
+        <div class="proj-links">
+          <a href="#" class="proj-link">↗ Live Demo</a>
+          <a href="#" class="proj-link">🐱 GitHub</a>
+        </div>
+      </div>
+    </div>
+  
+    <div class="proj-card reveal visible" data-cat="web">
+      <div class="proj-thumb">
+        🛒
+        <span class="proj-cat-badge">WEB</span>
+      </div>
+      <div class="proj-body">
+        <div class="proj-title">E-Commerce Store</div>
+        <div class="proj-desc">Site e-commerce moderne avec panier, paiement sécurisé et gestion des produits. Interface responsive et intuitive.</div>
+        <div class="proj-tags">
+          <span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">JavaScript</span>
+        </div>
+        <div class="proj-links">
+          <a href="#" class="proj-link">↗ Live Demo</a>
+          <a href="#" class="proj-link">🐱 GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section id="experience" class="experience">
+    <div class="section-head reveal visible">
+      <span class="eyebrow">Experience</span>
+      <h2 class="section-title">My <span class="grad">journey</span></h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal visible">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-header">
+            <div>
+              <div class="tl-role">Full-Stack Developer — Portfolio Projects</div>
+              <div class="tl-company">Freelance / Self-directed</div>
+            </div>
+            <span class="tl-date">2023 – Present</span>
+          </div>
+          <p class="tl-desc">Developed HealthCare Management System and FleetFlow API using Java Spring Boot, JWT authentication, Spring Security, JPA/Hibernate, and Docker. Deployed on Render with Aiven MySQL.</p>
+          <div class="tl-tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Docker</span><span class="tag">MySQL</span></div>
+        </div>
+      </div>
+      <div class="timeline-item reveal visible">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-header">
+            <div>
+              <div class="tl-role">AI Portfolio Builder — Multi-model AI Integration</div>
+              <div class="tl-company">Personal Project</div>
+            </div>
+            <span class="tl-date">2024</span>
+          </div>
+          <p class="tl-desc">Built a CV generator integrating Anthropic, OpenAI and Gemini APIs with Spring Boot, MapStruct, Flyway migrations, and Thymeleaf frontend.</p>
+          <div class="tl-tags"><span class="tag">AI</span><span class="tag">Anthropic</span><span class="tag">OpenAI</span><span class="tag">Thymeleaf</span></div>
+        </div>
+      </div>
+      <div class="timeline-item reveal visible">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-header">
+            <div>
+              <div class="tl-role">Concours Ministère de la Justice</div>
+              <div class="tl-company">Maroc — Préparation active</div>
+            </div>
+            <span class="tl-date">2025</span>
+          </div>
+          <p class="tl-desc">Préparation intensive couvrant l'algorithmique, les bases de données, les réseaux, le génie logiciel, les systèmes d'exploitation, et le droit numérique marocain (09-08, 07-03, 43-20).</p>
+          <div class="tl-tags"><span class="tag">Algorithmique</span><span class="tag">Réseaux</span><span class="tag">Droit numérique</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="contact">
+    <div class="orb orb-4"></div>
+
+    <div class="contact-left reveal visible">
+      <span class="eyebrow">Get In Touch</span>
+      <h2 class="contact-title">Let's work <span class="grad">together</span></h2>
+      <p class="contact-text">
+        Tu as un projet en tête ? Une idée à développer ? N'hésite pas à me contacter —
+        je suis disponible pour des opportunités freelance et des postes en entreprise.
+      </p>
+
+      <ul class="contact-info">
+        <li><div class="ci-icon">✉️</div><span>samiraelboussidi663@gmail.com</span></li>
+        <li><div class="ci-icon">📞</div><span>+212 6 06 67 54 72</span></li>
+        <li><div class="ci-icon">📍</div><span>Maroc, Beni Mellal</span></li>
+      </ul>
+
+      <div class="socials">
+        <a href="#" class="social-btn" title="GitHub">🐱</a>
+        <a href="#" class="social-btn" title="LinkedIn">💼</a>
+        <a href="#" class="social-btn" title="Twitter">🐦</a>
+        <a href="#" class="social-btn" title="Instagram">📸</a>
+      </div>
+    </div>
+
+    <form id="contactForm" class="contact-form reveal visible" novalidate="">
+      <div class="form-row">
+        <div class="field-wrap" id="wrapName">
+          <label for="fname">Your Name</label>
+          <input type="text" id="fname" placeholder="Samira Khwan">
+          <span class="field-err">Please enter your name.</span>
+        </div>
+        <div class="field-wrap" id="wrapEmail">
+          <label for="femail">Your Email</label>
+          <input type="email" id="femail" placeholder="samira@example.com">
+          <span class="field-err">Please enter a valid email.</span>
+        </div>
+      </div>
+      <div class="field-wrap" id="wrapMsg">
+        <label for="fmsg">Your Message</label>
+        <textarea id="fmsg" rows="5" placeholder="Tell me about your project..."></textarea>
+        <span class="field-err">Please write at least 10 characters.</span>
+      </div>
+      <button type="submit" class="btn btn-primary btn-full">Send Message →</button>
+      <div class="form-success" id="formSuccess">✅ Message sent! I'll get back to you soon.</div>
+    </form>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-inner">
+      <span class="logo">✦ <span>Samira</span>.</span>
+      <nav class="foot-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="foot-copy">© 2025 Samira. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button id="backTop" aria-label="Back to top" class="">↑</button>
+
+  <script src="script.js"></script>
+
+</body></html>
